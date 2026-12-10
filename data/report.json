@@ -2,971 +2,6 @@
   {
     "summary": {
       "projects_count": 16,
-      "last_update": "Sat, 05 Dec 2026 17:50:18 GMT",
-      "passed": 15,
-      "failed": 1,
-      "duration": 470391
-    },
-    "projects": [
-      {
-        "name": "admin-dashboard-next",
-        "repo": "admin-dashboard-next",
-        "url": "https://admin-dashboard-next-roan.vercel.app/",
-        "repoUrl": "https://github.com/wrujel/admin-dashboard-next",
-        "vendor": "Vercel",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:45:19.505Z",
-        "passed": 2,
-        "failed": 0,
-        "duration": 12494,
-        "tests": [
-          {
-            "name": "admin-dashboard-next - Login page",
-            "status": "passed",
-            "duration": 1030,
-            "startTime": "2026-12-05T17:45:19.505Z"
-          },
-          {
-            "name": "admin-dashboard-next - Dashboard, tables & analytics",
-            "status": "passed",
-            "duration": 11464,
-            "startTime": "2026-12-05T17:45:19.578Z"
-          }
-        ]
-      },
-      {
-        "name": "airbnb-clone",
-        "repo": "airbnb-clone",
-        "url": "https://demo-airbnb-clone-three-phi-45.vercel.app/",
-        "repoUrl": "https://github.com/wrujel/airbnb-clone",
-        "vendor": "Vercel",
-        "status": "warning",
-        "color": "yellow",
-        "startTime": "2026-12-05T17:45:19.491Z",
-        "passed": 4,
-        "failed": 1,
-        "duration": 59381,
-        "tests": [
-          {
-            "name": "airbnb-clone - Test home without logging in",
-            "status": "passed",
-            "duration": 1542,
-            "startTime": "2026-12-05T17:45:19.500Z"
-          },
-          {
-            "name": "airbnb-clone - Test email register",
-            "status": "passed",
-            "duration": 8481,
-            "startTime": "2026-12-05T17:45:19.491Z"
-          },
-          {
-            "name": "airbnb-clone - Test github login",
-            "status": "passed",
-            "duration": 9422,
-            "startTime": "2026-12-05T17:45:28.277Z"
-          },
-          {
-            "name": "airbnb-clone - Test home logged in",
-            "status": "passed",
-            "duration": 8687,
-            "startTime": "2026-12-05T17:45:37.709Z"
-          },
-          {
-            "name": "airbnb-clone - Test gmail login",
-            "status": "failed",
-            "duration": 31249,
-            "startTime": "2026-12-05T17:45:21.335Z"
-          }
-        ]
-      },
-      {
-        "name": "blog",
-        "repo": "blog",
-        "url": "https://blog.wrujel.com",
-        "repoUrl": "https://github.com/wrujel/blog",
-        "vendor": "Vercel",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:45:54.059Z",
-        "passed": 18,
-        "failed": 0,
-        "duration": 34315,
-        "tests": [
-          {
-            "name": "blog - RSS feed (en)",
-            "status": "passed",
-            "duration": 553,
-            "startTime": "2026-12-05T17:45:54.059Z"
-          },
-          {
-            "name": "blog - Canonical link",
-            "status": "passed",
-            "duration": 577,
-            "startTime": "2026-12-05T17:45:54.077Z"
-          },
-          {
-            "name": "blog - JSON Feed",
-            "status": "passed",
-            "duration": 111,
-            "startTime": "2026-12-05T17:45:54.678Z"
-          },
-          {
-            "name": "blog - RSS feed (es)",
-            "status": "passed",
-            "duration": 156,
-            "startTime": "2026-12-05T17:45:54.653Z"
-          },
-          {
-            "name": "blog - Sitemap",
-            "status": "passed",
-            "duration": 128,
-            "startTime": "2026-12-05T17:45:54.796Z"
-          },
-          {
-            "name": "blog - llms.txt",
-            "status": "passed",
-            "duration": 113,
-            "startTime": "2026-12-05T17:45:54.818Z"
-          },
-          {
-            "name": "blog - robots.txt",
-            "status": "passed",
-            "duration": 103,
-            "startTime": "2026-12-05T17:45:54.932Z"
-          },
-          {
-            "name": "blog - Latest posts API",
-            "status": "passed",
-            "duration": 131,
-            "startTime": "2026-12-05T17:45:54.940Z"
-          },
-          {
-            "name": "blog - Hero section",
-            "status": "passed",
-            "duration": 2328,
-            "startTime": "2026-12-05T17:45:55.081Z"
-          },
-          {
-            "name": "blog - Navbar",
-            "status": "passed",
-            "duration": 2786,
-            "startTime": "2026-12-05T17:45:55.044Z"
-          },
-          {
-            "name": "blog - Category showcase",
-            "status": "passed",
-            "duration": 4451,
-            "startTime": "2026-12-05T17:45:57.518Z"
-          },
-          {
-            "name": "blog - Latest articles",
-            "status": "passed",
-            "duration": 4480,
-            "startTime": "2026-12-05T17:45:57.897Z"
-          },
-          {
-            "name": "blog - Subscribe section",
-            "status": "passed",
-            "duration": 2228,
-            "startTime": "2026-12-05T17:46:01.980Z"
-          },
-          {
-            "name": "blog - Explore page",
-            "status": "passed",
-            "duration": 3562,
-            "startTime": "2026-12-05T17:46:04.221Z"
-          },
-          {
-            "name": "blog - Footer",
-            "status": "passed",
-            "duration": 6367,
-            "startTime": "2026-12-05T17:46:02.386Z"
-          },
-          {
-            "name": "blog - Blog post page",
-            "status": "passed",
-            "duration": 2449,
-            "startTime": "2026-12-05T17:46:07.879Z"
-          },
-          {
-            "name": "blog - Locale - Spanish",
-            "status": "passed",
-            "duration": 2053,
-            "startTime": "2026-12-05T17:46:08.884Z"
-          },
-          {
-            "name": "blog - Theme toggle",
-            "status": "passed",
-            "duration": 1739,
-            "startTime": "2026-12-05T17:46:10.340Z"
-          }
-        ]
-      },
-      {
-        "name": "clock-app",
-        "repo": "clock-app",
-        "url": "https://clock-app-wrujel.vercel.app/",
-        "repoUrl": "https://github.com/wrujel/clock-app",
-        "vendor": "Vercel",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:45:54.044Z",
-        "passed": 6,
-        "failed": 0,
-        "duration": 24900,
-        "tests": [
-          {
-            "name": "clock-app - Clock ticks",
-            "status": "passed",
-            "duration": 3106,
-            "startTime": "2026-12-05T17:45:54.044Z"
-          },
-          {
-            "name": "clock-app - Home page",
-            "status": "passed",
-            "duration": 3529,
-            "startTime": "2026-12-05T17:45:54.076Z"
-          },
-          {
-            "name": "clock-app - Quote refresh",
-            "status": "passed",
-            "duration": 7117,
-            "startTime": "2026-12-05T17:45:57.268Z"
-          },
-          {
-            "name": "clock-app - Stats panel",
-            "status": "passed",
-            "duration": 7288,
-            "startTime": "2026-12-05T17:45:57.717Z"
-          },
-          {
-            "name": "clock-app - Quote API",
-            "status": "passed",
-            "duration": 1355,
-            "startTime": "2026-12-05T17:46:04.396Z"
-          },
-          {
-            "name": "clock-app - Client data API",
-            "status": "passed",
-            "duration": 2505,
-            "startTime": "2026-12-05T17:46:05.055Z"
-          }
-        ]
-      },
-      {
-        "name": "django-crud-react",
-        "repo": "django-crud-react",
-        "url": "https://django-crud-react.onrender.com/",
-        "repoUrl": "https://github.com/wrujel/django-crud-react",
-        "vendor": "Render",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:46:12.950Z",
-        "passed": 2,
-        "failed": 0,
-        "duration": 65741,
-        "tests": [
-          {
-            "name": "django-crud-react - Test home",
-            "status": "passed",
-            "duration": 32238,
-            "startTime": "2026-12-05T17:46:12.955Z"
-          },
-          {
-            "name": "django-crud-react - Test create and delete task",
-            "status": "passed",
-            "duration": 33503,
-            "startTime": "2026-12-05T17:46:12.950Z"
-          }
-        ]
-      },
-      {
-        "name": "github-history",
-        "repo": "github-history",
-        "url": "https://github-history.vercel.app/",
-        "repoUrl": "https://github.com/wrujel/github-history",
-        "vendor": "Vercel",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:46:12.948Z",
-        "passed": 5,
-        "failed": 0,
-        "duration": 20008,
-        "tests": [
-          {
-            "name": "github-history - Commit timeline",
-            "status": "passed",
-            "duration": 2368,
-            "startTime": "2026-12-05T17:46:12.948Z"
-          },
-          {
-            "name": "github-history - Home page",
-            "status": "passed",
-            "duration": 2473,
-            "startTime": "2026-12-05T17:46:12.960Z"
-          },
-          {
-            "name": "github-history - Repository dropdown",
-            "status": "passed",
-            "duration": 3347,
-            "startTime": "2026-12-05T17:46:15.410Z"
-          },
-          {
-            "name": "github-history - Select a repository",
-            "status": "passed",
-            "duration": 5027,
-            "startTime": "2026-12-05T17:46:15.663Z"
-          },
-          {
-            "name": "github-history - Username validation",
-            "status": "passed",
-            "duration": 6793,
-            "startTime": "2026-12-05T17:46:18.766Z"
-          }
-        ]
-      },
-      {
-        "name": "leetcode-ui",
-        "repo": "leetcode-ui",
-        "url": "https://leetcode-ui.wilfredo-rujel.workers.dev/",
-        "repoUrl": "https://github.com/wrujel/leetcode-ui",
-        "vendor": "Cloudflare",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:46:47.552Z",
-        "passed": 19,
-        "failed": 0,
-        "duration": 33125,
-        "tests": [
-          {
-            "name": "leetcode-ui - Stat cards",
-            "status": "passed",
-            "duration": 999,
-            "startTime": "2026-12-05T17:46:47.552Z"
-          },
-          {
-            "name": "leetcode-ui - Navbar",
-            "status": "passed",
-            "duration": 1096,
-            "startTime": "2026-12-05T17:46:47.577Z"
-          },
-          {
-            "name": "leetcode-ui - Problem list",
-            "status": "passed",
-            "duration": 1587,
-            "startTime": "2026-12-05T17:46:48.785Z"
-          },
-          {
-            "name": "leetcode-ui - View switcher",
-            "status": "passed",
-            "duration": 2699,
-            "startTime": "2026-12-05T17:46:48.692Z"
-          },
-          {
-            "name": "leetcode-ui - Filter deep link",
-            "status": "passed",
-            "duration": 1429,
-            "startTime": "2026-12-05T17:46:51.402Z"
-          },
-          {
-            "name": "leetcode-ui - Difficulty filter",
-            "status": "passed",
-            "duration": 2465,
-            "startTime": "2026-12-05T17:46:50.380Z"
-          },
-          {
-            "name": "leetcode-ui - Search functionality",
-            "status": "passed",
-            "duration": 2068,
-            "startTime": "2026-12-05T17:46:52.852Z"
-          },
-          {
-            "name": "leetcode-ui - Filter panels",
-            "status": "passed",
-            "duration": 3477,
-            "startTime": "2026-12-05T17:46:52.838Z"
-          },
-          {
-            "name": "leetcode-ui - Pagination",
-            "status": "passed",
-            "duration": 3521,
-            "startTime": "2026-12-05T17:46:54.928Z"
-          },
-          {
-            "name": "leetcode-ui - Page size",
-            "status": "passed",
-            "duration": 2427,
-            "startTime": "2026-12-05T17:46:56.324Z"
-          },
-          {
-            "name": "leetcode-ui - Problem detail page",
-            "status": "passed",
-            "duration": 890,
-            "startTime": "2026-12-05T17:46:58.457Z"
-          },
-          {
-            "name": "leetcode-ui - Problem tab deep link",
-            "status": "passed",
-            "duration": 898,
-            "startTime": "2026-12-05T17:46:58.760Z"
-          },
-          {
-            "name": "leetcode-ui - Problem detail navigation",
-            "status": "passed",
-            "duration": 1079,
-            "startTime": "2026-12-05T17:46:59.356Z"
-          },
-          {
-            "name": "leetcode-ui - Charts view",
-            "status": "passed",
-            "duration": 2359,
-            "startTime": "2026-12-05T17:46:59.664Z"
-          },
-          {
-            "name": "leetcode-ui - Data API",
-            "status": "passed",
-            "duration": 2021,
-            "startTime": "2026-12-05T17:47:00.442Z"
-          },
-          {
-            "name": "leetcode-ui - Trailing slash redirect",
-            "status": "passed",
-            "duration": 1039,
-            "startTime": "2026-12-05T17:47:02.470Z"
-          },
-          {
-            "name": "leetcode-ui - Liveness probe",
-            "status": "passed",
-            "duration": 1540,
-            "startTime": "2026-12-05T17:47:02.031Z"
-          },
-          {
-            "name": "leetcode-ui - Footer links",
-            "status": "passed",
-            "duration": 691,
-            "startTime": "2026-12-05T17:47:03.516Z"
-          },
-          {
-            "name": "leetcode-ui - 404 page",
-            "status": "passed",
-            "duration": 840,
-            "startTime": "2026-12-05T17:47:03.578Z"
-          }
-        ]
-      },
-      {
-        "name": "movies-search",
-        "repo": "movies-search",
-        "url": "https://movies-search-five.vercel.app",
-        "repoUrl": "https://github.com/wrujel/movies-search",
-        "vendor": "Vercel",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:46:47.555Z",
-        "passed": 3,
-        "failed": 0,
-        "duration": 8088,
-        "tests": [
-          {
-            "name": "movies-search - Test page",
-            "status": "passed",
-            "duration": 831,
-            "startTime": "2026-12-05T17:46:47.576Z"
-          },
-          {
-            "name": "movies-search - Test search",
-            "status": "passed",
-            "duration": 2213,
-            "startTime": "2026-12-05T17:46:47.555Z"
-          },
-          {
-            "name": "movies-search - Test movie details modal",
-            "status": "passed",
-            "duration": 5044,
-            "startTime": "2026-12-05T17:46:48.548Z"
-          }
-        ]
-      },
-      {
-        "name": "netflix-clone",
-        "repo": "netflix-clone",
-        "url": "https://movies-app-o2ff-git-main-wrujels-projects.vercel.app/",
-        "repoUrl": "https://github.com/wrujel/netflix-clone",
-        "vendor": "Vercel",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:47:05.294Z",
-        "passed": 5,
-        "failed": 0,
-        "duration": 18802,
-        "tests": [
-          {
-            "name": "netflix-clone - Test home without logging in",
-            "status": "passed",
-            "duration": 1435,
-            "startTime": "2026-12-05T17:47:05.347Z"
-          },
-          {
-            "name": "netflix-clone - Test google login",
-            "status": "passed",
-            "duration": 2149,
-            "startTime": "2026-12-05T17:47:06.945Z"
-          },
-          {
-            "name": "netflix-clone - Test email register",
-            "status": "passed",
-            "duration": 4702,
-            "startTime": "2026-12-05T17:47:05.294Z"
-          },
-          {
-            "name": "netflix-clone - Test github login",
-            "status": "passed",
-            "duration": 3367,
-            "startTime": "2026-12-05T17:47:09.101Z"
-          },
-          {
-            "name": "netflix-clone - Test home logged in",
-            "status": "passed",
-            "duration": 7149,
-            "startTime": "2026-12-05T17:47:10.186Z"
-          }
-        ]
-      },
-      {
-        "name": "portfolio",
-        "repo": "portfolio",
-        "url": "https://wrujel.com",
-        "repoUrl": "https://github.com/wrujel/portfolio",
-        "vendor": "Vercel",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:47:05.343Z",
-        "passed": 22,
-        "failed": 0,
-        "duration": 35835,
-        "tests": [
-          {
-            "name": "portfolio - Hero section",
-            "status": "passed",
-            "duration": 1211,
-            "startTime": "2026-12-05T17:47:05.343Z"
-          },
-          {
-            "name": "portfolio - Navbar links",
-            "status": "passed",
-            "duration": 1298,
-            "startTime": "2026-12-05T17:47:05.362Z"
-          },
-          {
-            "name": "portfolio - About section",
-            "status": "passed",
-            "duration": 971,
-            "startTime": "2026-12-05T17:47:06.882Z"
-          },
-          {
-            "name": "portfolio - Section rail",
-            "status": "passed",
-            "duration": 1331,
-            "startTime": "2026-12-05T17:47:06.697Z"
-          },
-          {
-            "name": "portfolio - Projects section",
-            "status": "passed",
-            "duration": 754,
-            "startTime": "2026-12-05T17:47:07.860Z"
-          },
-          {
-            "name": "portfolio - Case studies section",
-            "status": "passed",
-            "duration": 882,
-            "startTime": "2026-12-05T17:47:08.079Z"
-          },
-          {
-            "name": "portfolio - Skills section",
-            "status": "passed",
-            "duration": 891,
-            "startTime": "2026-12-05T17:47:08.968Z"
-          },
-          {
-            "name": "portfolio - Case study dialog",
-            "status": "passed",
-            "duration": 2322,
-            "startTime": "2026-12-05T17:47:08.620Z"
-          },
-          {
-            "name": "portfolio - Services section",
-            "status": "passed",
-            "duration": 1287,
-            "startTime": "2026-12-05T17:47:10.977Z"
-          },
-          {
-            "name": "portfolio - LeetCode section",
-            "status": "passed",
-            "duration": 2990,
-            "startTime": "2026-12-05T17:47:09.866Z"
-          },
-          {
-            "name": "portfolio - Contact section",
-            "status": "passed",
-            "duration": 3511,
-            "startTime": "2026-12-05T17:47:12.280Z"
-          },
-          {
-            "name": "portfolio - Footer",
-            "status": "passed",
-            "duration": 752,
-            "startTime": "2026-12-05T17:47:15.798Z"
-          },
-          {
-            "name": "portfolio - Theme toggle",
-            "status": "passed",
-            "duration": 877,
-            "startTime": "2026-12-05T17:47:16.556Z"
-          },
-          {
-            "name": "portfolio - AI chat assistant",
-            "status": "passed",
-            "duration": 4652,
-            "startTime": "2026-12-05T17:47:12.863Z"
-          },
-          {
-            "name": "portfolio - Projects page",
-            "status": "passed",
-            "duration": 1431,
-            "startTime": "2026-12-05T17:47:17.440Z"
-          },
-          {
-            "name": "portfolio - Projects page language filter",
-            "status": "passed",
-            "duration": 1494,
-            "startTime": "2026-12-05T17:47:17.521Z"
-          },
-          {
-            "name": "portfolio - About page",
-            "status": "passed",
-            "duration": 1197,
-            "startTime": "2026-12-05T17:47:19.021Z"
-          },
-          {
-            "name": "portfolio - Project detail page",
-            "status": "passed",
-            "duration": 1541,
-            "startTime": "2026-12-05T17:47:18.880Z"
-          },
-          {
-            "name": "portfolio - Contact page",
-            "status": "passed",
-            "duration": 1183,
-            "startTime": "2026-12-05T17:47:20.428Z"
-          },
-          {
-            "name": "portfolio - Location page",
-            "status": "passed",
-            "duration": 1565,
-            "startTime": "2026-12-05T17:47:20.225Z"
-          },
-          {
-            "name": "portfolio - Not found page",
-            "status": "passed",
-            "duration": 1643,
-            "startTime": "2026-12-05T17:47:21.798Z"
-          },
-          {
-            "name": "portfolio - Locale - Spanish",
-            "status": "passed",
-            "duration": 2052,
-            "startTime": "2026-12-05T17:47:21.620Z"
-          }
-        ]
-      },
-      {
-        "name": "portfolio-web-template",
-        "repo": "portfolio-web-template",
-        "url": "https://portfolio-web-eight-tau.vercel.app",
-        "repoUrl": "https://github.com/wrujel/portfolio-web-template",
-        "vendor": "Vercel",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:47:24.579Z",
-        "passed": 8,
-        "failed": 0,
-        "duration": 15593,
-        "tests": [
-          {
-            "name": "portfolio-web-template - Navigation rail",
-            "status": "passed",
-            "duration": 1949,
-            "startTime": "2026-12-05T17:47:24.579Z"
-          },
-          {
-            "name": "portfolio-web-template - Header",
-            "status": "passed",
-            "duration": 561,
-            "startTime": "2026-12-05T17:47:26.644Z"
-          },
-          {
-            "name": "portfolio-web-template - Home page",
-            "status": "passed",
-            "duration": 2677,
-            "startTime": "2026-12-05T17:47:24.583Z"
-          },
-          {
-            "name": "portfolio-web-template - Services page",
-            "status": "passed",
-            "duration": 824,
-            "startTime": "2026-12-05T17:47:27.371Z"
-          },
-          {
-            "name": "portfolio-web-template - Projects page",
-            "status": "passed",
-            "duration": 2423,
-            "startTime": "2026-12-05T17:47:28.204Z"
-          },
-          {
-            "name": "portfolio-web-template - Customers page",
-            "status": "passed",
-            "duration": 1057,
-            "startTime": "2026-12-05T17:47:30.634Z"
-          },
-          {
-            "name": "portfolio-web-template - About page",
-            "status": "passed",
-            "duration": 5194,
-            "startTime": "2026-12-05T17:47:27.212Z"
-          },
-          {
-            "name": "portfolio-web-template - Contact page",
-            "status": "passed",
-            "duration": 908,
-            "startTime": "2026-12-05T17:47:31.700Z"
-          }
-        ]
-      },
-      {
-        "name": "rest-api-et",
-        "repo": "rest-api-et",
-        "url": "https://rest-api-et.onrender.com",
-        "repoUrl": "https://github.com/wrujel/rest-api-et",
-        "vendor": "Render",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:47:24.588Z",
-        "passed": 6,
-        "failed": 0,
-        "duration": 98919,
-        "tests": [
-          {
-            "name": "rest-api-et - API docs landing",
-            "status": "passed",
-            "duration": 32328,
-            "startTime": "2026-12-05T17:47:24.588Z"
-          },
-          {
-            "name": "rest-api-et - Endpoint selection",
-            "status": "passed",
-            "duration": 32742,
-            "startTime": "2026-12-05T17:47:24.592Z"
-          },
-          {
-            "name": "rest-api-et - API test client",
-            "status": "passed",
-            "duration": 3355,
-            "startTime": "2026-12-05T17:47:57.024Z"
-          },
-          {
-            "name": "rest-api-et - Sign in, session and sign out",
-            "status": "passed",
-            "duration": 6715,
-            "startTime": "2026-12-05T17:47:57.526Z"
-          },
-          {
-            "name": "rest-api-et - Register a new account",
-            "status": "passed",
-            "duration": 11969,
-            "startTime": "2026-12-05T17:48:00.389Z"
-          },
-          {
-            "name": "rest-api-et - Product CRUD",
-            "status": "passed",
-            "duration": 11810,
-            "startTime": "2026-12-05T17:48:04.251Z"
-          }
-        ]
-      },
-      {
-        "name": "slider-static",
-        "repo": "slider-static",
-        "url": "https://ephemeral-zuccutto-49ec06.netlify.app/",
-        "repoUrl": "https://github.com/wrujel/slider-static",
-        "vendor": "Netlify",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:48:16.902Z",
-        "passed": 1,
-        "failed": 0,
-        "duration": 6204,
-        "tests": [
-          {
-            "name": "slider-static - Test home",
-            "status": "passed",
-            "duration": 6204,
-            "startTime": "2026-12-05T17:48:16.902Z"
-          }
-        ]
-      },
-      {
-        "name": "tesla-landing",
-        "repo": "tesla-landing",
-        "url": "https://sage-daffodil-4904c3.netlify.app/",
-        "repoUrl": "https://github.com/wrujel/tesla-landing",
-        "vendor": "Netlify",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:48:16.899Z",
-        "passed": 3,
-        "failed": 0,
-        "duration": 9652,
-        "tests": [
-          {
-            "name": "tesla-landing - Test home",
-            "status": "passed",
-            "duration": 1504,
-            "startTime": "2026-12-05T17:48:16.907Z"
-          },
-          {
-            "name": "tesla-landing - Test second section",
-            "status": "passed",
-            "duration": 1560,
-            "startTime": "2026-12-05T17:48:16.899Z"
-          },
-          {
-            "name": "tesla-landing - Test last section",
-            "status": "passed",
-            "duration": 6588,
-            "startTime": "2026-12-05T17:48:18.551Z"
-          }
-        ]
-      },
-      {
-        "name": "tetris-javascript",
-        "repo": "tetris-javascript",
-        "url": "https://tetris-javascript-pi.vercel.app",
-        "repoUrl": "https://github.com/wrujel/tetris-javascript",
-        "vendor": "Vercel",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:48:26.047Z",
-        "passed": 3,
-        "failed": 0,
-        "duration": 8849,
-        "tests": [
-          {
-            "name": "tetris-javascript - Test home",
-            "status": "passed",
-            "duration": 1328,
-            "startTime": "2026-12-05T17:48:26.047Z"
-          },
-          {
-            "name": "tetris-javascript - Test solo mode",
-            "status": "passed",
-            "duration": 1999,
-            "startTime": "2026-12-05T17:48:26.097Z"
-          },
-          {
-            "name": "tetris-javascript - Test versus doom mode",
-            "status": "passed",
-            "duration": 5522,
-            "startTime": "2026-12-05T17:48:27.487Z"
-          }
-        ]
-      },
-      {
-        "name": "webpage-gpt",
-        "repo": "webpage-gpt",
-        "url": "https://webpage-gpt-wrujels-projects.vercel.app/",
-        "repoUrl": "https://github.com/wrujel/webpage-gpt",
-        "vendor": "Vercel",
-        "status": "passed",
-        "color": "green",
-        "startTime": "2026-12-05T17:48:26.077Z",
-        "passed": 11,
-        "failed": 0,
-        "duration": 18485,
-        "tests": [
-          {
-            "name": "webpage-gpt - Hero",
-            "status": "passed",
-            "duration": 2196,
-            "startTime": "2026-12-05T17:48:26.077Z"
-          },
-          {
-            "name": "webpage-gpt - Navbar",
-            "status": "passed",
-            "duration": 2107,
-            "startTime": "2026-12-05T17:48:26.082Z"
-          },
-          {
-            "name": "webpage-gpt - What is GPT-Bot",
-            "status": "passed",
-            "duration": 1049,
-            "startTime": "2026-12-05T17:48:28.393Z"
-          },
-          {
-            "name": "webpage-gpt - Partner marquee",
-            "status": "passed",
-            "duration": 1131,
-            "startTime": "2026-12-05T17:48:28.388Z"
-          },
-          {
-            "name": "webpage-gpt - Case studies",
-            "status": "passed",
-            "duration": 898,
-            "startTime": "2026-12-05T17:48:29.476Z"
-          },
-          {
-            "name": "webpage-gpt - The Robot",
-            "status": "passed",
-            "duration": 1002,
-            "startTime": "2026-12-05T17:48:29.583Z"
-          },
-          {
-            "name": "webpage-gpt - Early access CTA",
-            "status": "passed",
-            "duration": 847,
-            "startTime": "2026-12-05T17:48:30.387Z"
-          },
-          {
-            "name": "webpage-gpt - Library filmstrip",
-            "status": "passed",
-            "duration": 885,
-            "startTime": "2026-12-05T17:48:30.595Z"
-          },
-          {
-            "name": "webpage-gpt - Footer",
-            "status": "passed",
-            "duration": 1186,
-            "startTime": "2026-12-05T17:48:31.297Z"
-          },
-          {
-            "name": "webpage-gpt - Mobile menu",
-            "status": "passed",
-            "duration": 1551,
-            "startTime": "2026-12-05T17:48:31.488Z"
-          },
-          {
-            "name": "webpage-gpt - Preloader curtain",
-            "status": "passed",
-            "duration": 5633,
-            "startTime": "2026-12-05T17:48:32.545Z"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "summary": {
-      "projects_count": 16,
       "last_update": "Sat, 05 Dec 2026 18:25:18 GMT",
       "passed": 16,
       "failed": 0,
@@ -87809,6 +86844,971 @@
             "status": "passed",
             "duration": 5599,
             "startTime": "2026-12-10T04:46:33.797Z"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "summary": {
+      "projects_count": 16,
+      "last_update": "Thu, 10 Dec 2026 05:21:36 GMT",
+      "passed": 16,
+      "failed": 0,
+      "duration": 489271
+    },
+    "projects": [
+      {
+        "name": "admin-dashboard-next",
+        "repo": "admin-dashboard-next",
+        "url": "https://admin-dashboard-next-roan.vercel.app/",
+        "repoUrl": "https://github.com/wrujel/admin-dashboard-next",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:17:37.682Z",
+        "passed": 2,
+        "failed": 0,
+        "duration": 10540,
+        "tests": [
+          {
+            "name": "admin-dashboard-next - Login page",
+            "status": "passed",
+            "duration": 953,
+            "startTime": "2026-12-10T05:17:37.695Z"
+          },
+          {
+            "name": "admin-dashboard-next - Dashboard, tables & analytics",
+            "status": "passed",
+            "duration": 9587,
+            "startTime": "2026-12-10T05:17:37.682Z"
+          }
+        ]
+      },
+      {
+        "name": "airbnb-clone",
+        "repo": "airbnb-clone",
+        "url": "https://demo-airbnb-clone-three-phi-45.vercel.app/",
+        "repoUrl": "https://github.com/wrujel/airbnb-clone",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:17:37.682Z",
+        "passed": 5,
+        "failed": 0,
+        "duration": 42250,
+        "tests": [
+          {
+            "name": "airbnb-clone - Test home without logging in",
+            "status": "passed",
+            "duration": 1373,
+            "startTime": "2026-12-10T05:17:37.682Z"
+          },
+          {
+            "name": "airbnb-clone - Test email register",
+            "status": "passed",
+            "duration": 4114,
+            "startTime": "2026-12-10T05:17:37.780Z"
+          },
+          {
+            "name": "airbnb-clone - Test gmail login",
+            "status": "passed",
+            "duration": 14660,
+            "startTime": "2026-12-10T05:17:39.171Z"
+          },
+          {
+            "name": "airbnb-clone - Test github login",
+            "status": "passed",
+            "duration": 12420,
+            "startTime": "2026-12-10T05:17:42.065Z"
+          },
+          {
+            "name": "airbnb-clone - Test home logged in",
+            "status": "passed",
+            "duration": 9683,
+            "startTime": "2026-12-10T05:17:53.840Z"
+          }
+        ]
+      },
+      {
+        "name": "blog",
+        "repo": "blog",
+        "url": "https://blog.wrujel.com",
+        "repoUrl": "https://github.com/wrujel/blog",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:18:04.387Z",
+        "passed": 18,
+        "failed": 0,
+        "duration": 33413,
+        "tests": [
+          {
+            "name": "blog - Canonical link",
+            "status": "passed",
+            "duration": 746,
+            "startTime": "2026-12-10T05:18:04.387Z"
+          },
+          {
+            "name": "blog - RSS feed (en)",
+            "status": "passed",
+            "duration": 756,
+            "startTime": "2026-12-10T05:18:04.388Z"
+          },
+          {
+            "name": "blog - RSS feed (es)",
+            "status": "passed",
+            "duration": 127,
+            "startTime": "2026-12-10T05:18:05.153Z"
+          },
+          {
+            "name": "blog - JSON Feed",
+            "status": "passed",
+            "duration": 162,
+            "startTime": "2026-12-10T05:18:05.165Z"
+          },
+          {
+            "name": "blog - Sitemap",
+            "status": "passed",
+            "duration": 119,
+            "startTime": "2026-12-10T05:18:05.288Z"
+          },
+          {
+            "name": "blog - llms.txt",
+            "status": "passed",
+            "duration": 106,
+            "startTime": "2026-12-10T05:18:05.336Z"
+          },
+          {
+            "name": "blog - robots.txt",
+            "status": "passed",
+            "duration": 95,
+            "startTime": "2026-12-10T05:18:05.412Z"
+          },
+          {
+            "name": "blog - Latest posts API",
+            "status": "passed",
+            "duration": 108,
+            "startTime": "2026-12-10T05:18:05.447Z"
+          },
+          {
+            "name": "blog - Navbar",
+            "status": "passed",
+            "duration": 2418,
+            "startTime": "2026-12-10T05:18:05.516Z"
+          },
+          {
+            "name": "blog - Hero section",
+            "status": "passed",
+            "duration": 5181,
+            "startTime": "2026-12-10T05:18:05.564Z"
+          },
+          {
+            "name": "blog - Category showcase",
+            "status": "passed",
+            "duration": 3904,
+            "startTime": "2026-12-10T05:18:07.971Z"
+          },
+          {
+            "name": "blog - Latest articles",
+            "status": "passed",
+            "duration": 2001,
+            "startTime": "2026-12-10T05:18:10.795Z"
+          },
+          {
+            "name": "blog - Subscribe section",
+            "status": "passed",
+            "duration": 2097,
+            "startTime": "2026-12-10T05:18:11.885Z"
+          },
+          {
+            "name": "blog - Explore page",
+            "status": "passed",
+            "duration": 3081,
+            "startTime": "2026-12-10T05:18:13.992Z"
+          },
+          {
+            "name": "blog - Footer",
+            "status": "passed",
+            "duration": 5688,
+            "startTime": "2026-12-10T05:18:12.874Z"
+          },
+          {
+            "name": "blog - Blog post page",
+            "status": "passed",
+            "duration": 2704,
+            "startTime": "2026-12-10T05:18:17.079Z"
+          },
+          {
+            "name": "blog - Locale - Spanish",
+            "status": "passed",
+            "duration": 2145,
+            "startTime": "2026-12-10T05:18:18.573Z"
+          },
+          {
+            "name": "blog - Theme toggle",
+            "status": "passed",
+            "duration": 1975,
+            "startTime": "2026-12-10T05:18:19.792Z"
+          }
+        ]
+      },
+      {
+        "name": "clock-app",
+        "repo": "clock-app",
+        "url": "https://clock-app-wrujel.vercel.app/",
+        "repoUrl": "https://github.com/wrujel/clock-app",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:18:04.380Z",
+        "passed": 6,
+        "failed": 0,
+        "duration": 21942,
+        "tests": [
+          {
+            "name": "clock-app - Home page",
+            "status": "passed",
+            "duration": 3029,
+            "startTime": "2026-12-10T05:18:04.380Z"
+          },
+          {
+            "name": "clock-app - Clock ticks",
+            "status": "passed",
+            "duration": 3082,
+            "startTime": "2026-12-10T05:18:04.389Z"
+          },
+          {
+            "name": "clock-app - Quote refresh",
+            "status": "passed",
+            "duration": 6570,
+            "startTime": "2026-12-10T05:18:07.509Z"
+          },
+          {
+            "name": "clock-app - Stats panel",
+            "status": "passed",
+            "duration": 6738,
+            "startTime": "2026-12-10T05:18:07.585Z"
+          },
+          {
+            "name": "clock-app - Quote API",
+            "status": "passed",
+            "duration": 1179,
+            "startTime": "2026-12-10T05:18:14.089Z"
+          },
+          {
+            "name": "clock-app - Client data API",
+            "status": "passed",
+            "duration": 1344,
+            "startTime": "2026-12-10T05:18:14.331Z"
+          }
+        ]
+      },
+      {
+        "name": "django-crud-react",
+        "repo": "django-crud-react",
+        "url": "https://django-crud-react.onrender.com/",
+        "repoUrl": "https://github.com/wrujel/django-crud-react",
+        "vendor": "Render",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:18:22.593Z",
+        "passed": 2,
+        "failed": 0,
+        "duration": 65423,
+        "tests": [
+          {
+            "name": "django-crud-react - Test home",
+            "status": "passed",
+            "duration": 32377,
+            "startTime": "2026-12-10T05:18:22.593Z"
+          },
+          {
+            "name": "django-crud-react - Test create and delete task",
+            "status": "passed",
+            "duration": 33046,
+            "startTime": "2026-12-10T05:18:22.610Z"
+          }
+        ]
+      },
+      {
+        "name": "github-history",
+        "repo": "github-history",
+        "url": "https://github-history.vercel.app/",
+        "repoUrl": "https://github.com/wrujel/github-history",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:18:22.612Z",
+        "passed": 5,
+        "failed": 0,
+        "duration": 20620,
+        "tests": [
+          {
+            "name": "github-history - Home page",
+            "status": "passed",
+            "duration": 2201,
+            "startTime": "2026-12-10T05:18:22.612Z"
+          },
+          {
+            "name": "github-history - Commit timeline",
+            "status": "passed",
+            "duration": 2241,
+            "startTime": "2026-12-10T05:18:22.665Z"
+          },
+          {
+            "name": "github-history - Repository dropdown",
+            "status": "passed",
+            "duration": 3464,
+            "startTime": "2026-12-10T05:18:25.007Z"
+          },
+          {
+            "name": "github-history - Select a repository",
+            "status": "passed",
+            "duration": 5251,
+            "startTime": "2026-12-10T05:18:25.022Z"
+          },
+          {
+            "name": "github-history - Username validation",
+            "status": "passed",
+            "duration": 7463,
+            "startTime": "2026-12-10T05:18:28.479Z"
+          }
+        ]
+      },
+      {
+        "name": "leetcode-ui",
+        "repo": "leetcode-ui",
+        "url": "https://leetcode-ui.wilfredo-rujel.workers.dev/",
+        "repoUrl": "https://github.com/wrujel/leetcode-ui",
+        "vendor": "Cloudflare",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:18:56.678Z",
+        "passed": 19,
+        "failed": 0,
+        "duration": 32828,
+        "tests": [
+          {
+            "name": "leetcode-ui - Stat cards",
+            "status": "passed",
+            "duration": 912,
+            "startTime": "2026-12-10T05:18:56.678Z"
+          },
+          {
+            "name": "leetcode-ui - Navbar",
+            "status": "passed",
+            "duration": 993,
+            "startTime": "2026-12-10T05:18:56.679Z"
+          },
+          {
+            "name": "leetcode-ui - Problem list",
+            "status": "passed",
+            "duration": 1497,
+            "startTime": "2026-12-10T05:18:57.781Z"
+          },
+          {
+            "name": "leetcode-ui - View switcher",
+            "status": "passed",
+            "duration": 2607,
+            "startTime": "2026-12-10T05:18:57.696Z"
+          },
+          {
+            "name": "leetcode-ui - Filter deep link",
+            "status": "passed",
+            "duration": 2351,
+            "startTime": "2026-12-10T05:19:00.310Z"
+          },
+          {
+            "name": "leetcode-ui - Difficulty filter",
+            "status": "passed",
+            "duration": 4071,
+            "startTime": "2026-12-10T05:18:59.287Z"
+          },
+          {
+            "name": "leetcode-ui - Filter panels",
+            "status": "passed",
+            "duration": 1713,
+            "startTime": "2026-12-10T05:19:02.668Z"
+          },
+          {
+            "name": "leetcode-ui - Search functionality",
+            "status": "passed",
+            "duration": 2064,
+            "startTime": "2026-12-10T05:19:03.366Z"
+          },
+          {
+            "name": "leetcode-ui - Pagination",
+            "status": "passed",
+            "duration": 3035,
+            "startTime": "2026-12-10T05:19:04.387Z"
+          },
+          {
+            "name": "leetcode-ui - Page size",
+            "status": "passed",
+            "duration": 2429,
+            "startTime": "2026-12-10T05:19:05.437Z"
+          },
+          {
+            "name": "leetcode-ui - Problem detail page",
+            "status": "passed",
+            "duration": 918,
+            "startTime": "2026-12-10T05:19:07.430Z"
+          },
+          {
+            "name": "leetcode-ui - Problem tab deep link",
+            "status": "passed",
+            "duration": 838,
+            "startTime": "2026-12-10T05:19:07.872Z"
+          },
+          {
+            "name": "leetcode-ui - Problem detail navigation",
+            "status": "passed",
+            "duration": 1044,
+            "startTime": "2026-12-10T05:19:08.356Z"
+          },
+          {
+            "name": "leetcode-ui - Charts view",
+            "status": "passed",
+            "duration": 2350,
+            "startTime": "2026-12-10T05:19:08.716Z"
+          },
+          {
+            "name": "leetcode-ui - Data API",
+            "status": "passed",
+            "duration": 1941,
+            "startTime": "2026-12-10T05:19:09.407Z"
+          },
+          {
+            "name": "leetcode-ui - Trailing slash redirect",
+            "status": "passed",
+            "duration": 1039,
+            "startTime": "2026-12-10T05:19:11.356Z"
+          },
+          {
+            "name": "leetcode-ui - Liveness probe",
+            "status": "passed",
+            "duration": 1495,
+            "startTime": "2026-12-10T05:19:11.072Z"
+          },
+          {
+            "name": "leetcode-ui - Footer links",
+            "status": "passed",
+            "duration": 701,
+            "startTime": "2026-12-10T05:19:12.401Z"
+          },
+          {
+            "name": "leetcode-ui - 404 page",
+            "status": "passed",
+            "duration": 830,
+            "startTime": "2026-12-10T05:19:12.574Z"
+          }
+        ]
+      },
+      {
+        "name": "movies-search",
+        "repo": "movies-search",
+        "url": "https://movies-search-five.vercel.app",
+        "repoUrl": "https://github.com/wrujel/movies-search",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:18:56.684Z",
+        "passed": 3,
+        "failed": 0,
+        "duration": 6130,
+        "tests": [
+          {
+            "name": "movies-search - Test page",
+            "status": "passed",
+            "duration": 699,
+            "startTime": "2026-12-10T05:18:56.689Z"
+          },
+          {
+            "name": "movies-search - Test search",
+            "status": "passed",
+            "duration": 1463,
+            "startTime": "2026-12-10T05:18:56.684Z"
+          },
+          {
+            "name": "movies-search - Test movie details modal",
+            "status": "passed",
+            "duration": 3968,
+            "startTime": "2026-12-10T05:18:57.593Z"
+          }
+        ]
+      },
+      {
+        "name": "netflix-clone",
+        "repo": "netflix-clone",
+        "url": "https://movies-app-o2ff-git-main-wrujels-projects.vercel.app/",
+        "repoUrl": "https://github.com/wrujel/netflix-clone",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:19:14.282Z",
+        "passed": 5,
+        "failed": 0,
+        "duration": 18509,
+        "tests": [
+          {
+            "name": "netflix-clone - Test home without logging in",
+            "status": "passed",
+            "duration": 1496,
+            "startTime": "2026-12-10T05:19:14.284Z"
+          },
+          {
+            "name": "netflix-clone - Test google login",
+            "status": "passed",
+            "duration": 2215,
+            "startTime": "2026-12-10T05:19:15.896Z"
+          },
+          {
+            "name": "netflix-clone - Test email register",
+            "status": "passed",
+            "duration": 4990,
+            "startTime": "2026-12-10T05:19:14.282Z"
+          },
+          {
+            "name": "netflix-clone - Test github login",
+            "status": "passed",
+            "duration": 3154,
+            "startTime": "2026-12-10T05:19:18.121Z"
+          },
+          {
+            "name": "netflix-clone - Test home logged in",
+            "status": "passed",
+            "duration": 6654,
+            "startTime": "2026-12-10T05:19:19.388Z"
+          }
+        ]
+      },
+      {
+        "name": "portfolio",
+        "repo": "portfolio",
+        "url": "https://wrujel.com",
+        "repoUrl": "https://github.com/wrujel/portfolio",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:19:14.287Z",
+        "passed": 22,
+        "failed": 0,
+        "duration": 35739,
+        "tests": [
+          {
+            "name": "portfolio - Hero section",
+            "status": "passed",
+            "duration": 1611,
+            "startTime": "2026-12-10T05:19:14.287Z"
+          },
+          {
+            "name": "portfolio - Navbar links",
+            "status": "passed",
+            "duration": 1622,
+            "startTime": "2026-12-10T05:19:14.289Z"
+          },
+          {
+            "name": "portfolio - About section",
+            "status": "passed",
+            "duration": 865,
+            "startTime": "2026-12-10T05:19:16.167Z"
+          },
+          {
+            "name": "portfolio - Section rail",
+            "status": "passed",
+            "duration": 1414,
+            "startTime": "2026-12-10T05:19:16.088Z"
+          },
+          {
+            "name": "portfolio - Projects section",
+            "status": "passed",
+            "duration": 864,
+            "startTime": "2026-12-10T05:19:17.068Z"
+          },
+          {
+            "name": "portfolio - Case studies section",
+            "status": "passed",
+            "duration": 871,
+            "startTime": "2026-12-10T05:19:17.509Z"
+          },
+          {
+            "name": "portfolio - Skills section",
+            "status": "passed",
+            "duration": 896,
+            "startTime": "2026-12-10T05:19:18.388Z"
+          },
+          {
+            "name": "portfolio - Case study dialog",
+            "status": "passed",
+            "duration": 2043,
+            "startTime": "2026-12-10T05:19:17.939Z"
+          },
+          {
+            "name": "portfolio - Services section",
+            "status": "passed",
+            "duration": 1007,
+            "startTime": "2026-12-10T05:19:20.067Z"
+          },
+          {
+            "name": "portfolio - LeetCode section",
+            "status": "passed",
+            "duration": 2890,
+            "startTime": "2026-12-10T05:19:19.292Z"
+          },
+          {
+            "name": "portfolio - Contact section",
+            "status": "passed",
+            "duration": 3459,
+            "startTime": "2026-12-10T05:19:21.087Z"
+          },
+          {
+            "name": "portfolio - Footer",
+            "status": "passed",
+            "duration": 1066,
+            "startTime": "2026-12-10T05:19:24.552Z"
+          },
+          {
+            "name": "portfolio - Theme toggle",
+            "status": "passed",
+            "duration": 905,
+            "startTime": "2026-12-10T05:19:25.624Z"
+          },
+          {
+            "name": "portfolio - AI chat assistant",
+            "status": "passed",
+            "duration": 4349,
+            "startTime": "2026-12-10T05:19:22.191Z"
+          },
+          {
+            "name": "portfolio - Projects page",
+            "status": "passed",
+            "duration": 1187,
+            "startTime": "2026-12-10T05:19:26.536Z"
+          },
+          {
+            "name": "portfolio - Projects page language filter",
+            "status": "passed",
+            "duration": 1418,
+            "startTime": "2026-12-10T05:19:26.621Z"
+          },
+          {
+            "name": "portfolio - About page",
+            "status": "passed",
+            "duration": 1186,
+            "startTime": "2026-12-10T05:19:28.045Z"
+          },
+          {
+            "name": "portfolio - Project detail page",
+            "status": "passed",
+            "duration": 1588,
+            "startTime": "2026-12-10T05:19:27.729Z"
+          },
+          {
+            "name": "portfolio - Contact page",
+            "status": "passed",
+            "duration": 1250,
+            "startTime": "2026-12-10T05:19:29.324Z"
+          },
+          {
+            "name": "portfolio - Location page",
+            "status": "passed",
+            "duration": 1670,
+            "startTime": "2026-12-10T05:19:29.238Z"
+          },
+          {
+            "name": "portfolio - Not found page",
+            "status": "passed",
+            "duration": 1349,
+            "startTime": "2026-12-10T05:19:30.913Z"
+          },
+          {
+            "name": "portfolio - Locale - Spanish",
+            "status": "passed",
+            "duration": 2229,
+            "startTime": "2026-12-10T05:19:30.579Z"
+          }
+        ]
+      },
+      {
+        "name": "portfolio-web-template",
+        "repo": "portfolio-web-template",
+        "url": "https://portfolio-web-eight-tau.vercel.app",
+        "repoUrl": "https://github.com/wrujel/portfolio-web-template",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:19:33.607Z",
+        "passed": 8,
+        "failed": 0,
+        "duration": 22080,
+        "tests": [
+          {
+            "name": "portfolio-web-template - Navigation rail",
+            "status": "passed",
+            "duration": 1874,
+            "startTime": "2026-12-10T05:19:33.607Z"
+          },
+          {
+            "name": "portfolio-web-template - Header",
+            "status": "passed",
+            "duration": 599,
+            "startTime": "2026-12-10T05:19:35.656Z"
+          },
+          {
+            "name": "portfolio-web-template - Home page",
+            "status": "passed",
+            "duration": 2627,
+            "startTime": "2026-12-10T05:19:33.608Z"
+          },
+          {
+            "name": "portfolio-web-template - Services page",
+            "status": "passed",
+            "duration": 2651,
+            "startTime": "2026-12-10T05:19:36.406Z"
+          },
+          {
+            "name": "portfolio-web-template - Projects page",
+            "status": "passed",
+            "duration": 2401,
+            "startTime": "2026-12-10T05:19:39.064Z"
+          },
+          {
+            "name": "portfolio-web-template - About page",
+            "status": "passed",
+            "duration": 7718,
+            "startTime": "2026-12-10T05:19:36.264Z"
+          },
+          {
+            "name": "portfolio-web-template - Contact page",
+            "status": "passed",
+            "duration": 822,
+            "startTime": "2026-12-10T05:19:43.989Z"
+          },
+          {
+            "name": "portfolio-web-template - Customers page",
+            "status": "passed",
+            "duration": 3388,
+            "startTime": "2026-12-10T05:19:41.473Z"
+          }
+        ]
+      },
+      {
+        "name": "rest-api-et",
+        "repo": "rest-api-et",
+        "url": "https://rest-api-et.onrender.com",
+        "repoUrl": "https://github.com/wrujel/rest-api-et",
+        "vendor": "Render",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:19:33.610Z",
+        "passed": 6,
+        "failed": 0,
+        "duration": 101779,
+        "tests": [
+          {
+            "name": "rest-api-et - API docs landing",
+            "status": "passed",
+            "duration": 32387,
+            "startTime": "2026-12-10T05:19:33.610Z"
+          },
+          {
+            "name": "rest-api-et - Endpoint selection",
+            "status": "passed",
+            "duration": 33129,
+            "startTime": "2026-12-10T05:19:33.674Z"
+          },
+          {
+            "name": "rest-api-et - API test client",
+            "status": "passed",
+            "duration": 3404,
+            "startTime": "2026-12-10T05:20:06.165Z"
+          },
+          {
+            "name": "rest-api-et - Sign in, session and sign out",
+            "status": "passed",
+            "duration": 6662,
+            "startTime": "2026-12-10T05:20:07.006Z"
+          },
+          {
+            "name": "rest-api-et - Register a new account",
+            "status": "passed",
+            "duration": 12295,
+            "startTime": "2026-12-10T05:20:09.578Z"
+          },
+          {
+            "name": "rest-api-et - Product CRUD",
+            "status": "passed",
+            "duration": 13902,
+            "startTime": "2026-12-10T05:20:13.677Z"
+          }
+        ]
+      },
+      {
+        "name": "slider-static",
+        "repo": "slider-static",
+        "url": "https://ephemeral-zuccutto-49ec06.netlify.app/",
+        "repoUrl": "https://github.com/wrujel/slider-static",
+        "vendor": "Netlify",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:20:28.315Z",
+        "passed": 1,
+        "failed": 0,
+        "duration": 8188,
+        "tests": [
+          {
+            "name": "slider-static - Test home",
+            "status": "passed",
+            "duration": 8188,
+            "startTime": "2026-12-10T05:20:28.315Z"
+          }
+        ]
+      },
+      {
+        "name": "tesla-landing",
+        "repo": "tesla-landing",
+        "url": "https://sage-daffodil-4904c3.netlify.app/",
+        "repoUrl": "https://github.com/wrujel/tesla-landing",
+        "vendor": "Netlify",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:20:28.316Z",
+        "passed": 3,
+        "failed": 0,
+        "duration": 28523,
+        "tests": [
+          {
+            "name": "tesla-landing - Test second section",
+            "status": "passed",
+            "duration": 11540,
+            "startTime": "2026-12-10T05:20:28.316Z"
+          },
+          {
+            "name": "tesla-landing - Test home",
+            "status": "passed",
+            "duration": 11702,
+            "startTime": "2026-12-10T05:20:28.317Z"
+          },
+          {
+            "name": "tesla-landing - Test last section",
+            "status": "passed",
+            "duration": 5281,
+            "startTime": "2026-12-10T05:20:40.015Z"
+          }
+        ]
+      },
+      {
+        "name": "tetris-javascript",
+        "repo": "tetris-javascript",
+        "url": "https://tetris-javascript-pi.vercel.app",
+        "repoUrl": "https://github.com/wrujel/tetris-javascript",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:20:46.181Z",
+        "passed": 3,
+        "failed": 0,
+        "duration": 13998,
+        "tests": [
+          {
+            "name": "tetris-javascript - Test home",
+            "status": "passed",
+            "duration": 1497,
+            "startTime": "2026-12-10T05:20:46.190Z"
+          },
+          {
+            "name": "tetris-javascript - Test solo mode",
+            "status": "passed",
+            "duration": 2392,
+            "startTime": "2026-12-10T05:20:46.181Z"
+          },
+          {
+            "name": "tetris-javascript - Test versus doom mode",
+            "status": "passed",
+            "duration": 10109,
+            "startTime": "2026-12-10T05:20:47.880Z"
+          }
+        ]
+      },
+      {
+        "name": "webpage-gpt",
+        "repo": "webpage-gpt",
+        "url": "https://webpage-gpt-wrujels-projects.vercel.app/",
+        "repoUrl": "https://github.com/wrujel/webpage-gpt",
+        "vendor": "Vercel",
+        "status": "passed",
+        "color": "green",
+        "startTime": "2026-12-10T05:20:46.188Z",
+        "passed": 11,
+        "failed": 0,
+        "duration": 27309,
+        "tests": [
+          {
+            "name": "webpage-gpt - Hero",
+            "status": "passed",
+            "duration": 2096,
+            "startTime": "2026-12-10T05:20:46.192Z"
+          },
+          {
+            "name": "webpage-gpt - Navbar",
+            "status": "passed",
+            "duration": 2278,
+            "startTime": "2026-12-10T05:20:46.188Z"
+          },
+          {
+            "name": "webpage-gpt - Partner marquee",
+            "status": "passed",
+            "duration": 5700,
+            "startTime": "2026-12-10T05:20:48.481Z"
+          },
+          {
+            "name": "webpage-gpt - What is GPT-Bot",
+            "status": "passed",
+            "duration": 5904,
+            "startTime": "2026-12-10T05:20:48.578Z"
+          },
+          {
+            "name": "webpage-gpt - Case studies",
+            "status": "passed",
+            "duration": 802,
+            "startTime": "2026-12-10T05:20:54.191Z"
+          },
+          {
+            "name": "webpage-gpt - The Robot",
+            "status": "passed",
+            "duration": 787,
+            "startTime": "2026-12-10T05:20:54.493Z"
+          },
+          {
+            "name": "webpage-gpt - Early access CTA",
+            "status": "passed",
+            "duration": 814,
+            "startTime": "2026-12-10T05:20:55.073Z"
+          },
+          {
+            "name": "webpage-gpt - Library filmstrip",
+            "status": "passed",
+            "duration": 873,
+            "startTime": "2026-12-10T05:20:55.288Z"
+          },
+          {
+            "name": "webpage-gpt - Footer",
+            "status": "passed",
+            "duration": 814,
+            "startTime": "2026-12-10T05:20:55.894Z"
+          },
+          {
+            "name": "webpage-gpt - Mobile menu",
+            "status": "passed",
+            "duration": 927,
+            "startTime": "2026-12-10T05:20:56.170Z"
+          },
+          {
+            "name": "webpage-gpt - Preloader curtain",
+            "status": "passed",
+            "duration": 6314,
+            "startTime": "2026-12-10T05:20:56.717Z"
           }
         ]
       }
