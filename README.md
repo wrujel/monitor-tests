@@ -2,11 +2,11 @@
 ## &#x1F4CA; Summary:
 <p><ul>
             <li><span>Total Projects: 16</span></li>
-            <li><span>Last Update: Fri, 25 Dec 2026 22:05:19 GMT</span></li>
-            <li><span>Passed: 15</span></li>
-            <li><span>Failed: 1</span></li>
+            <li><span>Last Update: Fri, 25 Dec 2026 22:13:19 GMT</span></li>
+            <li><span>Passed: 16</span></li>
+            <li><span>Failed: 0</span></li>
             <li><span>Duration: 
-              489.18 sec
+              447.19 sec
             </span></li>
           </ul></p>
   
@@ -69,9 +69,9 @@
                     <td><a href="https://github-history.vercel.app/">github-history</a></td>
                     <td><a href="https://github.com/wrujel/github-history">Link</a></td>
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
-                    <td>⚠️</td>
-                    <td>3/5</td>
-                    <td align='right'>57.78</td>
+                    <td>✅</td>
+                    <td>5/5</td>
+                    <td align='right'>15.79</td>
                   </tr><tr>
                     <td><a href="https://leetcode-ui.wilfredo-rujel.workers.dev/">leetcode-ui</a></td>
                     <td><a href="https://github.com/wrujel/leetcode-ui">Link</a></td>
@@ -327,27 +327,27 @@
                           <td>github-history</td>
                           <td>Home page</td>
                           <td>✅</td>
-                          <td align='right'>1.40</td>
+                          <td align='right'>1.38</td>
                         </tr><tr>
                           <td>github-history</td>
                           <td>Commit timeline</td>
                           <td>✅</td>
-                          <td align='right'>2.79</td>
+                          <td align='right'>2.72</td>
+                        </tr><tr>
+                          <td>github-history</td>
+                          <td>Repository dropdown</td>
+                          <td>✅</td>
+                          <td align='right'>3.29</td>
+                        </tr><tr>
+                          <td>github-history</td>
+                          <td>Username validation</td>
+                          <td>✅</td>
+                          <td align='right'>3.21</td>
                         </tr><tr>
                           <td>github-history</td>
                           <td>Select a repository</td>
                           <td>✅</td>
-                          <td align='right'>5.06</td>
-                        </tr><tr>
-                          <td>github-history</td>
-                          <td>Username validation</td>
-                          <td>❌</td>
-                          <td align='right'>15.92</td>
-                        </tr><tr>
-                          <td>github-history</td>
-                          <td>Repository dropdown</td>
-                          <td>❌</td>
-                          <td align='right'>32.60</td>
+                          <td align='right'>5.17</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Stat cards</td>
