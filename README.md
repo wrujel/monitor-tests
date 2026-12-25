@@ -2,11 +2,11 @@
 ## &#x1F4CA; Summary:
 <p><ul>
             <li><span>Total Projects: 16</span></li>
-            <li><span>Last Update: Fri, 25 Dec 2026 20:47:48 GMT</span></li>
+            <li><span>Last Update: Fri, 25 Dec 2026 21:18:48 GMT</span></li>
             <li><span>Passed: 15</span></li>
             <li><span>Failed: 1</span></li>
             <li><span>Duration: 
-              396.05 sec
+              541.50 sec
             </span></li>
           </ul></p>
   
@@ -36,7 +36,7 @@
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
                     <td>✅</td>
                     <td>2/2</td>
-                    <td align='right'>6.88</td>
+                    <td align='right'>54.89</td>
                   </tr><tr>
                     <td><a href="https://demo-airbnb-clone-three-phi-45.vercel.app/">airbnb-clone</a></td>
                     <td><a href="https://github.com/wrujel/airbnb-clone">Link</a></td>
@@ -50,14 +50,14 @@
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
                     <td>✅</td>
                     <td>18/18</td>
-                    <td align='right'>28.63</td>
+                    <td align='right'>30.47</td>
                   </tr><tr>
                     <td><a href="https://clock-app-wrujel.vercel.app/">clock-app</a></td>
                     <td><a href="https://github.com/wrujel/clock-app">Link</a></td>
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
                     <td>✅</td>
                     <td>6/6</td>
-                    <td align='right'>16.75</td>
+                    <td align='right'>68.45</td>
                   </tr><tr>
                     <td><a href="https://django-crud-react.onrender.com/">django-crud-react</a></td>
                     <td><a href="https://github.com/wrujel/django-crud-react">Link</a></td>
@@ -71,14 +71,14 @@
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
                     <td>⚠️</td>
                     <td>3/5</td>
-                    <td align='right'>57.46</td>
+                    <td align='right'>57.78</td>
                   </tr><tr>
                     <td><a href="https://leetcode-ui.wilfredo-rujel.workers.dev/">leetcode-ui</a></td>
                     <td><a href="https://github.com/wrujel/leetcode-ui">Link</a></td>
                     <td><img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white" alt="Cloudflare"/></td>
                     <td>✅</td>
                     <td>19/19</td>
-                    <td align='right'>30.52</td>
+                    <td align='right'>30.97</td>
                   </tr><tr>
                     <td><a href="https://movies-search-five.vercel.app">movies-search</a></td>
                     <td><a href="https://github.com/wrujel/movies-search">Link</a></td>
@@ -99,21 +99,21 @@
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
                     <td>✅</td>
                     <td>22/22</td>
-                    <td align='right'>32.92</td>
+                    <td align='right'>37.37</td>
                   </tr><tr>
                     <td><a href="https://portfolio-web-eight-tau.vercel.app">portfolio-web-template</a></td>
                     <td><a href="https://github.com/wrujel/portfolio-web-template">Link</a></td>
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
                     <td>✅</td>
                     <td>8/8</td>
-                    <td align='right'>15.41</td>
+                    <td align='right'>17.35</td>
                   </tr><tr>
                     <td><a href="https://rest-api-et.onrender.com">rest-api-et</a></td>
                     <td><a href="https://github.com/wrujel/rest-api-et">Link</a></td>
                     <td><img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" alt="onrender"/></td>
                     <td>✅</td>
                     <td>6/6</td>
-                    <td align='right'>73.92</td>
+                    <td align='right'>109.67</td>
                   </tr><tr>
                     <td><a href="https://ephemeral-zuccutto-49ec06.netlify.app/">slider-static</a></td>
                     <td><a href="https://github.com/wrujel/slider-static">Link</a></td>
@@ -134,7 +134,7 @@
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
                     <td>✅</td>
                     <td>3/3</td>
-                    <td align='right'>7.22</td>
+                    <td align='right'>8.17</td>
                   </tr><tr>
                     <td><a href="https://webpage-gpt-wrujels-projects.vercel.app/">webpage-gpt</a></td>
                     <td><a href="https://github.com/wrujel/webpage-gpt">Link</a></td>
@@ -162,12 +162,12 @@
                           <td>admin-dashboard-next</td>
                           <td>Login page</td>
                           <td>✅</td>
-                          <td align='right'>0.99</td>
+                          <td align='right'>19.79</td>
                         </tr><tr>
                           <td>admin-dashboard-next</td>
                           <td>Dashboard, tables & analytics</td>
                           <td>✅</td>
-                          <td align='right'>5.89</td>
+                          <td align='right'>35.10</td>
                         </tr><tr>
                           <td>airbnb-clone</td>
                           <td>Test home without logging in</td>
@@ -195,124 +195,124 @@
                           <td align='right'>5.24</td>
                         </tr><tr>
                           <td>blog</td>
-                          <td>RSS feed (en)</td>
-                          <td>✅</td>
-                          <td align='right'>0.99</td>
-                        </tr><tr>
-                          <td>blog</td>
                           <td>Canonical link</td>
                           <td>✅</td>
-                          <td align='right'>1.01</td>
+                          <td align='right'>0.38</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>RSS feed (es)</td>
                           <td>✅</td>
-                          <td align='right'>0.32</td>
+                          <td align='right'>0.34</td>
+                        </tr><tr>
+                          <td>blog</td>
+                          <td>RSS feed (en)</td>
+                          <td>✅</td>
+                          <td align='right'>0.85</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>JSON Feed</td>
                           <td>✅</td>
-                          <td align='right'>0.37</td>
-                        </tr><tr>
-                          <td>blog</td>
-                          <td>llms.txt</td>
-                          <td>✅</td>
-                          <td align='right'>0.28</td>
+                          <td align='right'>0.39</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Sitemap</td>
                           <td>✅</td>
-                          <td align='right'>0.44</td>
+                          <td align='right'>0.41</td>
+                        </tr><tr>
+                          <td>blog</td>
+                          <td>llms.txt</td>
+                          <td>✅</td>
+                          <td align='right'>0.29</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>robots.txt</td>
                           <td>✅</td>
-                          <td align='right'>0.27</td>
+                          <td align='right'>0.29</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Latest posts API</td>
                           <td>✅</td>
-                          <td align='right'>0.27</td>
+                          <td align='right'>0.29</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Navbar</td>
                           <td>✅</td>
-                          <td align='right'>2.13</td>
+                          <td align='right'>2.38</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Hero section</td>
                           <td>✅</td>
-                          <td align='right'>2.34</td>
+                          <td align='right'>2.41</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Category showcase</td>
                           <td>✅</td>
-                          <td align='right'>1.96</td>
+                          <td align='right'>2.06</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Latest articles</td>
                           <td>✅</td>
-                          <td align='right'>1.99</td>
+                          <td align='right'>1.93</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Subscribe section</td>
                           <td>✅</td>
-                          <td align='right'>1.82</td>
+                          <td align='right'>1.90</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Explore page</td>
                           <td>✅</td>
-                          <td align='right'>2.91</td>
+                          <td align='right'>3.73</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Footer</td>
                           <td>✅</td>
-                          <td align='right'>5.19</td>
+                          <td align='right'>6.18</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Blog post page</td>
                           <td>✅</td>
-                          <td align='right'>2.33</td>
+                          <td align='right'>2.47</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Locale</td>
                           <td>✅</td>
-                          <td align='right'>2.22</td>
+                          <td align='right'>2.25</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Theme toggle</td>
                           <td>✅</td>
-                          <td align='right'>1.80</td>
+                          <td align='right'>1.91</td>
                         </tr><tr>
                           <td>clock-app</td>
                           <td>Home page</td>
                           <td>✅</td>
-                          <td align='right'>3.31</td>
-                        </tr><tr>
-                          <td>clock-app</td>
-                          <td>Clock ticks</td>
-                          <td>✅</td>
-                          <td align='right'>3.87</td>
+                          <td align='right'>17.21</td>
                         </tr><tr>
                           <td>clock-app</td>
                           <td>Quote refresh</td>
                           <td>✅</td>
-                          <td align='right'>2.81</td>
+                          <td align='right'>5.37</td>
+                        </tr><tr>
+                          <td>clock-app</td>
+                          <td>Clock ticks</td>
+                          <td>✅</td>
+                          <td align='right'>23.51</td>
                         </tr><tr>
                           <td>clock-app</td>
                           <td>Quote API</td>
                           <td>✅</td>
-                          <td align='right'>1.48</td>
-                        </tr><tr>
-                          <td>clock-app</td>
-                          <td>Stats panel</td>
-                          <td>✅</td>
-                          <td align='right'>4.04</td>
+                          <td align='right'>6.17</td>
                         </tr><tr>
                           <td>clock-app</td>
                           <td>Client data API</td>
                           <td>✅</td>
-                          <td align='right'>1.24</td>
+                          <td align='right'>4.19</td>
+                        </tr><tr>
+                          <td>clock-app</td>
+                          <td>Stats panel</td>
+                          <td>✅</td>
+                          <td align='right'>12.00</td>
                         </tr><tr>
                           <td>django-crud-react</td>
                           <td>Test home</td>
@@ -327,57 +327,57 @@
                           <td>github-history</td>
                           <td>Home page</td>
                           <td>✅</td>
-                          <td align='right'>1.03</td>
+                          <td align='right'>1.40</td>
                         </tr><tr>
                           <td>github-history</td>
                           <td>Commit timeline</td>
                           <td>✅</td>
-                          <td align='right'>2.84</td>
+                          <td align='right'>2.79</td>
                         </tr><tr>
                           <td>github-history</td>
                           <td>Select a repository</td>
                           <td>✅</td>
-                          <td align='right'>5.13</td>
+                          <td align='right'>5.06</td>
                         </tr><tr>
                           <td>github-history</td>
                           <td>Username validation</td>
                           <td>❌</td>
-                          <td align='right'>15.84</td>
+                          <td align='right'>15.92</td>
                         </tr><tr>
                           <td>github-history</td>
                           <td>Repository dropdown</td>
                           <td>❌</td>
-                          <td align='right'>32.63</td>
+                          <td align='right'>32.60</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Stat cards</td>
                           <td>✅</td>
-                          <td align='right'>0.80</td>
+                          <td align='right'>0.79</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Navbar</td>
                           <td>✅</td>
-                          <td align='right'>0.83</td>
+                          <td align='right'>0.86</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Problem list</td>
                           <td>✅</td>
-                          <td align='right'>1.53</td>
+                          <td align='right'>1.62</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>View switcher</td>
                           <td>✅</td>
-                          <td align='right'>2.63</td>
-                        </tr><tr>
-                          <td>leetcode-ui</td>
-                          <td>Difficulty filter</td>
-                          <td>✅</td>
-                          <td align='right'>2.48</td>
+                          <td align='right'>2.70</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Filter deep link</td>
                           <td>✅</td>
-                          <td align='right'>1.48</td>
+                          <td align='right'>1.32</td>
+                        </tr><tr>
+                          <td>leetcode-ui</td>
+                          <td>Difficulty filter</td>
+                          <td>✅</td>
+                          <td align='right'>2.55</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Filter panels</td>
@@ -387,62 +387,62 @@
                           <td>leetcode-ui</td>
                           <td>Search functionality</td>
                           <td>✅</td>
-                          <td align='right'>2.05</td>
+                          <td align='right'>2.07</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Page size</td>
                           <td>✅</td>
-                          <td align='right'>2.44</td>
+                          <td align='right'>2.48</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Pagination</td>
                           <td>✅</td>
-                          <td align='right'>3.24</td>
+                          <td align='right'>3.21</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Problem detail page</td>
                           <td>✅</td>
-                          <td align='right'>0.95</td>
+                          <td align='right'>0.96</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Problem tab deep link</td>
                           <td>✅</td>
-                          <td align='right'>0.88</td>
+                          <td align='right'>0.92</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Problem detail navigation</td>
                           <td>✅</td>
-                          <td align='right'>1.09</td>
+                          <td align='right'>1.13</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Charts view</td>
                           <td>✅</td>
-                          <td align='right'>2.44</td>
+                          <td align='right'>2.42</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Data API</td>
                           <td>✅</td>
-                          <td align='right'>1.68</td>
+                          <td align='right'>1.89</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Liveness probe</td>
                           <td>✅</td>
-                          <td align='right'>1.26</td>
+                          <td align='right'>1.33</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Trailing slash redirect</td>
                           <td>✅</td>
-                          <td align='right'>1.40</td>
+                          <td align='right'>1.31</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>Footer links</td>
                           <td>✅</td>
-                          <td align='right'>0.74</td>
+                          <td align='right'>0.76</td>
                         </tr><tr>
                           <td>leetcode-ui</td>
                           <td>404 page</td>
                           <td>✅</td>
-                          <td align='right'>0.88</td>
+                          <td align='right'>0.93</td>
                         </tr><tr>
                           <td>movies-search</td>
                           <td>Test page</td>
@@ -487,77 +487,77 @@
                           <td>portfolio</td>
                           <td>Hero section</td>
                           <td>✅</td>
-                          <td align='right'>0.93</td>
+                          <td align='right'>1.09</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Navbar links</td>
                           <td>✅</td>
-                          <td align='right'>1.04</td>
+                          <td align='right'>1.37</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>About section</td>
                           <td>✅</td>
-                          <td align='right'>0.90</td>
+                          <td align='right'>1.11</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Section rail</td>
                           <td>✅</td>
-                          <td align='right'>1.30</td>
+                          <td align='right'>1.83</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Projects section</td>
                           <td>✅</td>
-                          <td align='right'>0.89</td>
+                          <td align='right'>0.98</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Case studies section</td>
                           <td>✅</td>
-                          <td align='right'>0.85</td>
+                          <td align='right'>1.38</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Skills section</td>
                           <td>✅</td>
-                          <td align='right'>0.94</td>
+                          <td align='right'>0.96</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Case study dialog</td>
                           <td>✅</td>
-                          <td align='right'>2.16</td>
+                          <td align='right'>2.60</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Services section</td>
                           <td>✅</td>
-                          <td align='right'>1.21</td>
+                          <td align='right'>1.36</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>LeetCode section</td>
                           <td>✅</td>
-                          <td align='right'>2.75</td>
+                          <td align='right'>2.78</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Contact section</td>
                           <td>✅</td>
-                          <td align='right'>2.08</td>
+                          <td align='right'>2.03</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Footer</td>
                           <td>✅</td>
-                          <td align='right'>0.98</td>
+                          <td align='right'>1.38</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>AI chat assistant</td>
                           <td>✅</td>
-                          <td align='right'>2.93</td>
+                          <td align='right'>3.22</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Theme toggle</td>
                           <td>✅</td>
-                          <td align='right'>1.01</td>
+                          <td align='right'>0.98</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Projects page</td>
                           <td>✅</td>
-                          <td align='right'>1.34</td>
+                          <td align='right'>1.40</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Projects page language filter</td>
@@ -567,102 +567,102 @@
                           <td>portfolio</td>
                           <td>Project detail page</td>
                           <td>✅</td>
-                          <td align='right'>1.57</td>
+                          <td align='right'>1.70</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>About page</td>
                           <td>✅</td>
-                          <td align='right'>1.32</td>
+                          <td align='right'>1.47</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Location page</td>
                           <td>✅</td>
-                          <td align='right'>1.64</td>
+                          <td align='right'>1.70</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Contact page</td>
                           <td>✅</td>
-                          <td align='right'>1.86</td>
+                          <td align='right'>1.54</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Not found page</td>
                           <td>✅</td>
-                          <td align='right'>1.25</td>
+                          <td align='right'>1.99</td>
                         </tr><tr>
                           <td>portfolio</td>
                           <td>Locale</td>
                           <td>✅</td>
-                          <td align='right'>2.47</td>
+                          <td align='right'>3.00</td>
                         </tr><tr>
                           <td>portfolio-web-template</td>
                           <td>Navigation rail</td>
                           <td>✅</td>
-                          <td align='right'>1.89</td>
+                          <td align='right'>2.13</td>
                         </tr><tr>
                           <td>portfolio-web-template</td>
                           <td>Home page</td>
                           <td>✅</td>
-                          <td align='right'>2.49</td>
+                          <td align='right'>2.66</td>
                         </tr><tr>
                           <td>portfolio-web-template</td>
                           <td>Header</td>
                           <td>✅</td>
-                          <td align='right'>0.62</td>
+                          <td align='right'>0.76</td>
                         </tr><tr>
                           <td>portfolio-web-template</td>
                           <td>Services page</td>
                           <td>✅</td>
-                          <td align='right'>0.79</td>
+                          <td align='right'>1.03</td>
                         </tr><tr>
                           <td>portfolio-web-template</td>
                           <td>Projects page</td>
                           <td>✅</td>
-                          <td align='right'>2.04</td>
+                          <td align='right'>2.53</td>
                         </tr><tr>
                           <td>portfolio-web-template</td>
                           <td>Customers page</td>
                           <td>✅</td>
-                          <td align='right'>1.26</td>
-                        </tr><tr>
-                          <td>portfolio-web-template</td>
-                          <td>Contact page</td>
-                          <td>✅</td>
-                          <td align='right'>1.02</td>
+                          <td align='right'>1.46</td>
                         </tr><tr>
                           <td>portfolio-web-template</td>
                           <td>About page</td>
                           <td>✅</td>
-                          <td align='right'>5.29</td>
+                          <td align='right'>5.44</td>
+                        </tr><tr>
+                          <td>portfolio-web-template</td>
+                          <td>Contact page</td>
+                          <td>✅</td>
+                          <td align='right'>1.35</td>
                         </tr><tr>
                           <td>rest-api-et</td>
                           <td>API docs landing</td>
                           <td>✅</td>
-                          <td align='right'>17.84</td>
+                          <td align='right'>16.85</td>
                         </tr><tr>
                           <td>rest-api-et</td>
                           <td>Endpoint selection</td>
                           <td>✅</td>
-                          <td align='right'>18.16</td>
+                          <td align='right'>24.50</td>
                         </tr><tr>
                           <td>rest-api-et</td>
                           <td>API test client</td>
                           <td>✅</td>
-                          <td align='right'>2.97</td>
+                          <td align='right'>11.00</td>
                         </tr><tr>
                           <td>rest-api-et</td>
                           <td>Sign in, session and sign out</td>
                           <td>✅</td>
-                          <td align='right'>8.46</td>
+                          <td align='right'>18.13</td>
                         </tr><tr>
                           <td>rest-api-et</td>
                           <td>Register a new account</td>
                           <td>✅</td>
-                          <td align='right'>13.50</td>
+                          <td align='right'>20.90</td>
                         </tr><tr>
                           <td>rest-api-et</td>
                           <td>Product CRUD</td>
                           <td>✅</td>
-                          <td align='right'>12.99</td>
+                          <td align='right'>18.30</td>
                         </tr><tr>
                           <td>slider-static</td>
                           <td>Test home</td>
@@ -687,17 +687,17 @@
                           <td>tetris-javascript</td>
                           <td>Test home</td>
                           <td>✅</td>
-                          <td align='right'>1.09</td>
+                          <td align='right'>1.48</td>
                         </tr><tr>
                           <td>tetris-javascript</td>
                           <td>Test solo mode</td>
                           <td>✅</td>
-                          <td align='right'>1.23</td>
+                          <td align='right'>1.70</td>
                         </tr><tr>
                           <td>tetris-javascript</td>
                           <td>Test versus doom mode</td>
                           <td>✅</td>
-                          <td align='right'>4.90</td>
+                          <td align='right'>5.00</td>
                         </tr><tr>
                           <td>webpage-gpt</td>
                           <td>Navbar</td>
