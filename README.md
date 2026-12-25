@@ -2,11 +2,11 @@
 ## &#x1F4CA; Summary:
 <p><ul>
             <li><span>Total Projects: 16</span></li>
-            <li><span>Last Update: Fri, 25 Dec 2026 22:13:19 GMT</span></li>
+            <li><span>Last Update: Fri, 25 Dec 2026 23:25:49 GMT</span></li>
             <li><span>Passed: 16</span></li>
             <li><span>Failed: 0</span></li>
             <li><span>Duration: 
-              447.19 sec
+              445.30 sec
             </span></li>
           </ul></p>
   
@@ -50,14 +50,14 @@
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
                     <td>✅</td>
                     <td>18/18</td>
-                    <td align='right'>30.47</td>
+                    <td align='right'>27.76</td>
                   </tr><tr>
                     <td><a href="https://clock-app-wrujel.vercel.app/">clock-app</a></td>
                     <td><a href="https://github.com/wrujel/clock-app">Link</a></td>
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
                     <td>✅</td>
                     <td>6/6</td>
-                    <td align='right'>16.07</td>
+                    <td align='right'>16.89</td>
                   </tr><tr>
                     <td><a href="https://django-crud-react.onrender.com/">django-crud-react</a></td>
                     <td><a href="https://github.com/wrujel/django-crud-react">Link</a></td>
@@ -195,124 +195,124 @@
                           <td align='right'>5.24</td>
                         </tr><tr>
                           <td>blog</td>
+                          <td>RSS feed (en)</td>
+                          <td>✅</td>
+                          <td align='right'>0.77</td>
+                        </tr><tr>
+                          <td>blog</td>
                           <td>Canonical link</td>
                           <td>✅</td>
-                          <td align='right'>0.38</td>
+                          <td align='right'>0.80</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>RSS feed (es)</td>
                           <td>✅</td>
-                          <td align='right'>0.34</td>
-                        </tr><tr>
-                          <td>blog</td>
-                          <td>RSS feed (en)</td>
-                          <td>✅</td>
-                          <td align='right'>0.85</td>
+                          <td align='right'>0.36</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>JSON Feed</td>
                           <td>✅</td>
-                          <td align='right'>0.39</td>
-                        </tr><tr>
-                          <td>blog</td>
-                          <td>Sitemap</td>
-                          <td>✅</td>
-                          <td align='right'>0.41</td>
+                          <td align='right'>0.37</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>llms.txt</td>
                           <td>✅</td>
-                          <td align='right'>0.29</td>
+                          <td align='right'>0.28</td>
                         </tr><tr>
                           <td>blog</td>
-                          <td>robots.txt</td>
+                          <td>Sitemap</td>
                           <td>✅</td>
-                          <td align='right'>0.29</td>
+                          <td align='right'>0.47</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Latest posts API</td>
                           <td>✅</td>
-                          <td align='right'>0.29</td>
+                          <td align='right'>0.30</td>
+                        </tr><tr>
+                          <td>blog</td>
+                          <td>robots.txt</td>
+                          <td>✅</td>
+                          <td align='right'>0.56</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Navbar</td>
                           <td>✅</td>
-                          <td align='right'>2.38</td>
+                          <td align='right'>2.05</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Hero section</td>
                           <td>✅</td>
-                          <td align='right'>2.41</td>
+                          <td align='right'>2.27</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Category showcase</td>
                           <td>✅</td>
-                          <td align='right'>2.06</td>
+                          <td align='right'>1.75</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Latest articles</td>
                           <td>✅</td>
-                          <td align='right'>1.93</td>
+                          <td align='right'>1.80</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Subscribe section</td>
                           <td>✅</td>
-                          <td align='right'>1.90</td>
+                          <td align='right'>1.74</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Explore page</td>
                           <td>✅</td>
-                          <td align='right'>3.73</td>
+                          <td align='right'>2.71</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Footer</td>
                           <td>✅</td>
-                          <td align='right'>6.18</td>
+                          <td align='right'>5.09</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Blog post page</td>
                           <td>✅</td>
-                          <td align='right'>2.47</td>
+                          <td align='right'>2.50</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Locale</td>
                           <td>✅</td>
-                          <td align='right'>2.25</td>
+                          <td align='right'>2.21</td>
                         </tr><tr>
                           <td>blog</td>
                           <td>Theme toggle</td>
                           <td>✅</td>
-                          <td align='right'>1.91</td>
+                          <td align='right'>1.75</td>
                         </tr><tr>
                           <td>clock-app</td>
                           <td>Clock ticks</td>
                           <td>✅</td>
-                          <td align='right'>2.89</td>
+                          <td align='right'>3.33</td>
                         </tr><tr>
                           <td>clock-app</td>
                           <td>Home page</td>
                           <td>✅</td>
-                          <td align='right'>3.02</td>
+                          <td align='right'>3.95</td>
                         </tr><tr>
                           <td>clock-app</td>
                           <td>Quote refresh</td>
                           <td>✅</td>
-                          <td align='right'>3.65</td>
-                        </tr><tr>
-                          <td>clock-app</td>
-                          <td>Stats panel</td>
-                          <td>✅</td>
-                          <td align='right'>3.90</td>
+                          <td align='right'>2.77</td>
                         </tr><tr>
                           <td>clock-app</td>
                           <td>Quote API</td>
                           <td>✅</td>
-                          <td align='right'>1.21</td>
+                          <td align='right'>1.23</td>
+                        </tr><tr>
+                          <td>clock-app</td>
+                          <td>Stats panel</td>
+                          <td>✅</td>
+                          <td align='right'>4.38</td>
                         </tr><tr>
                           <td>clock-app</td>
                           <td>Client data API</td>
                           <td>✅</td>
-                          <td align='right'>1.39</td>
+                          <td align='right'>1.24</td>
                         </tr><tr>
                           <td>django-crud-react</td>
                           <td>Test home</td>
