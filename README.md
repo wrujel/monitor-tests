@@ -2,11 +2,11 @@
 ## &#x1F4CA; Summary:
 <p><ul>
             <li><span>Total Projects: 17</span></li>
-            <li><span>Last Update: Wed, 30 Dec 2026 13:35:42 GMT</span></li>
-            <li><span>Passed: 16</span></li>
-            <li><span>Failed: 1</span></li>
+            <li><span>Last Update: Wed, 30 Dec 2026 14:04:00 GMT</span></li>
+            <li><span>Passed: 17</span></li>
+            <li><span>Failed: 0</span></li>
             <li><span>Duration: 
-              393.50 sec
+              280.92 sec
             </span></li>
           </ul></p>
   
@@ -139,9 +139,9 @@
                     <td><a href="https://vision-rust-eta.vercel.app">vision-rust</a></td>
                     <td><a href="https://github.com/wrujel/vision-rust">Link</a></td>
                     <td><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="vercel"/></td>
-                    <td>⚠️</td>
-                    <td>2/3</td>
-                    <td align='right'>124.00</td>
+                    <td>✅</td>
+                    <td>3/3</td>
+                    <td align='right'>11.42</td>
                   </tr><tr>
                     <td><a href="https://webpage-gpt-wrujels-projects.vercel.app/">webpage-gpt</a></td>
                     <td><a href="https://github.com/wrujel/webpage-gpt">Link</a></td>
@@ -719,17 +719,17 @@
                           <td>vision-rust</td>
                           <td>Test home</td>
                           <td>✅</td>
-                          <td align='right'>1.30</td>
+                          <td align='right'>1.70</td>
                         </tr><tr>
                           <td>vision-rust</td>
                           <td>Test patterns</td>
                           <td>✅</td>
-                          <td align='right'>1.68</td>
+                          <td align='right'>1.22</td>
                         </tr><tr>
                           <td>vision-rust</td>
                           <td>Test detection</td>
-                          <td>❌</td>
-                          <td align='right'>121.02</td>
+                          <td>✅</td>
+                          <td align='right'>8.51</td>
                         </tr><tr>
                           <td>webpage-gpt</td>
                           <td>Hero</td>
